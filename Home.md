@@ -7,4 +7,5 @@ dpkg-query -W -f='${Package}\n'
 
 ## Reference
 https://book.hacktricks.xyz/
+
 https://highon.coffee/blog/nmap-cheat-sheet/
